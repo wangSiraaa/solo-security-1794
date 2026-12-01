@@ -1,0 +1,14 @@
+{
+  "policy_id": "POL-CONFLICT-004",
+  "case_id": "case-conflict",
+  "component_batch": "reader-batch-T2",
+  "archive_ids": ["ARC-A", "ARC-B", "ARC-C"],
+  "groups": [
+    {
+      "group_id": "roll-conflict",
+      "fragments": {"f1": "ARC-A", "f2": "ARC-B", "f3": "ARC-C"},
+      "quorum": 2
+    }
+  ],
+  "tolerated_unreadable_days": 2
+}

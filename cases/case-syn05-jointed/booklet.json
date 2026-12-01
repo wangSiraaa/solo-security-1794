@@ -1,0 +1,22 @@
+{
+  "booklet_id": "BK-SYN05-003-J",
+  "component_batch": "reader-batch-S9",
+  "days": 5,
+  "marginals": {"p1": 2, "p2": 2, "p3": 2, "p4": 2},
+  "joints": [
+    {"ports": ["p1", "p2"], "days": 0},
+    {"ports": ["p3", "p4"], "days": 0},
+    {"ports": ["p1", "p3"], "days": 1},
+    {"ports": ["p1", "p4"], "days": 1},
+    {"ports": ["p2", "p3"], "days": 1},
+    {"ports": ["p2", "p4"], "days": 1}
+  ],
+  "archives": {
+    "p1": {"archive_id": "ARC-P1"},
+    "p2": {"archive_id": "ARC-P2"},
+    "p3": {"archive_id": "ARC-P3"},
+    "p4": {"archive_id": "ARC-P4"}
+  },
+  "signed": true,
+  "note": "合成保约联合项版：显式登记两个组内对同停 0 天，四个跨片组对各同停 1 天，第五天全开；组内永不同停故无失读"
+}

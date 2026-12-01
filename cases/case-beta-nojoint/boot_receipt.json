@@ -1,0 +1,8 @@
+{
+  "machine": "M-BETA",
+  "slot": "a",
+  "generation": 7,
+  "result": "pass",
+  "component_batch": "reader-batch-R7-rollback",
+  "note": "回退组件原机试启单：原样保留"
+}

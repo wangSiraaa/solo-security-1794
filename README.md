@@ -262,3 +262,18 @@ python3 scripts/build_package.py
 这里的 HMAC、设备密钥和“自检”都是本地模拟，用来把状态机和审计记录做完整；
 它不是真实安全启动、TPM 或硬件 A/B 实现。真实系统还需要硬件信任根、
 签名链、防回滚计数器和经过认证的自检结果。
+
+## 保险复核：只凭合计数核算最坏失读天数
+
+[`assurance/`](assurance/) 是同一仓库的保险复核侧：试验方只交边际计数和可选
+联合停摆计数（不交每日明细），复核器枚举**完整日状态的联合分布**（不假设各口
+独立），在所有合法逐日搭配中求互斥片组保约的最坏失读天数，按限额签认或拒签，
+拒签时附一条与全部合计数相符的合法逐日安排。四种裁决：签认、超限额拒签、
+试验凭据抵触、缺册候补；同口不同名按试验档号比对，禁止拼册。
+
+- 原理、六个工况与结果总表：[`records/assurance-cases.md`](records/assurance-cases.md)
+- 正式查案页（HTML/Markdown/证据清单）：`records/case-pages/`
+- 一键复跑（测试 + 全部案件裁决出页）：`./scripts/adjudicate_cases.sh`
+- 单案与询问型式区间：`./assure adjudicate cases/<案> --out ...`、
+  `./assure query cases/<案> --down-archives ARC-A ARC-B`
+- 其他客户的摆放与索赔只进内柜索引，公开页不含其标识与明细（有回归测试把关）。

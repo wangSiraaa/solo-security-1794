@@ -1,0 +1,8 @@
+{
+  "case_id": "case-syn05-jointed",
+  "internal_only": {
+    "CLIENT-INTERNAL-77": "765bf6a031ebcf4392208178de3e405af409663eaae454514d7edf14d8ed44c7"
+  },
+  "aggregate_sha256": "17e9da7fb8bfe4de463b24c7e1eaa3b64ce3c05e708c44bbe910bd8647c67584",
+  "handling": "限内柜调阅，禁止并入公开查案页"
+}

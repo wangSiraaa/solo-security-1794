@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>查案页 case-syn05-jointed</title>
+<style>
+body { font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+       margin: 2rem; color: #1a1a1a; }
+h1 { border-bottom: 2px solid #444; padding-bottom: .3rem; }
+.verdict { font-size: 1.2rem; padding: .8rem 1rem; border-radius: 6px; }
+.signed { background: #e2f4e2; border: 1px solid #2e7d32; }
+.rejected, .conflict, .awaiting { background: #fdecea; border: 1px solid #c62828; }
+.失读 { color: #c62828; font-weight: bold; }
+.可读 { color: #2e7d32; }
+table { border-collapse: collapse; margin: .5rem 0 1rem; }
+pre { background: #f5f5f5; padding: 1rem; overflow-x: auto; font-size: .85rem; }
+.public-note { font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>离线读盘复本可用性 · 正式查案页</h1>
+<p class="verdict signed">结论：签认（限额守得住）</p>
+
+    <section>
+      <h2>一、凭据来源</h2>
+      <ul>
+        <li>案号：case-syn05-jointed；保约号：POL-SYN05-003</li>
+        <li>接班组件批次：reader-batch-S9</li>
+        <li>试验册：BK-SYN05-003-J；
+            联合项：p1、p2 同停 0 天；p3、p4 同停 0 天；p1、p3 同停 1 天；p1、p4 同停 1 天；p2、p3 同停 1 天；p2、p4 同停 1 天</li>
+        <li>边际合计：p1（档号 ARC-P1）停 2 天；p2（档号 ARC-P2）停 2 天；p3（档号 ARC-P3）停 2 天；p4（档号 ARC-P4）停 2 天</li>
+        <li>核算口径：日子等权，每天一套完整开/停状态；按试验时档号比对，不拼册；
+            不假设各口独立，直接枚举完整日状态的联合分布。</li>
+        <li>原始凭据摘要（含原机试启单、读件验单）见文末证据清单，原件原样保留。</li>
+      </ul>
+    </section>
+    
+
+    <section>
+      <h2>二、最坏天数</h2>
+      <ul>
+        <li>试验册天数：5 天；与全部合计数相符的逐日搭配数：
+            1 种</li>
+        <li><strong>最坏失读：0 天</strong>；
+            最好失读：0 天</li>
+        <li>整季容许失读限额：3 天</li>
+      </ul>
+      <h3>各停摆型式的发生天数区间（可询问的合计约束）</h3>
+      <table border="1" cellspacing="0" cellpadding="4">
+        <tr><th>当天停摆档号</th><th>最少几天</th><th>最多几天</th></tr>
+        <tr><td>全开</td><td>1</td><td>1</td></tr><tr><td>ARC-P1</td><td>0</td><td>0</td></tr><tr><td>ARC-P2</td><td>0</td><td>0</td></tr><tr><td>ARC-P1、ARC-P2</td><td>0</td><td>0</td></tr><tr><td>ARC-P3</td><td>0</td><td>0</td></tr><tr><td>ARC-P1、ARC-P3</td><td>1</td><td>1</td></tr><tr><td>ARC-P2、ARC-P3</td><td>1</td><td>1</td></tr><tr><td>ARC-P1、ARC-P2、ARC-P3</td><td>0</td><td>0</td></tr><tr><td>ARC-P4</td><td>0</td><td>0</td></tr><tr><td>ARC-P1、ARC-P4</td><td>1</td><td>1</td></tr><tr><td>ARC-P2、ARC-P4</td><td>1</td><td>1</td></tr><tr><td>ARC-P1、ARC-P2、ARC-P4</td><td>0</td><td>0</td></tr><tr><td>ARC-P3、ARC-P4</td><td>0</td><td>0</td></tr><tr><td>ARC-P1、ARC-P3、ARC-P4</td><td>0</td><td>0</td></tr><tr><td>ARC-P2、ARC-P3、ARC-P4</td><td>0</td><td>0</td></tr><tr><td>ARC-P1、ARC-P2、ARC-P3、ARC-P4</td><td>0</td><td>0</td></tr>
+      </table>
+    </section>
+    
+    <section><h2>三、签认</h2><p>所有合法逐日搭配的失读天数均不超过限额。</p></section>
+    
+<section>
+  <h2>四、裁决理由</h2>
+  <ul><li>最坏失读 0 天 &lt;= 限额 3 天，签认</li></ul>
+</section>
+<section>
+  <h2>五、证据清单（原件保留）</h2>
+  <pre>{
+  &quot;case_id&quot;: &quot;case-syn05-jointed&quot;,
+  &quot;policy_id&quot;: &quot;POL-SYN05-003&quot;,
+  &quot;component_batch&quot;: &quot;reader-batch-S9&quot;,
+  &quot;source_hashes&quot;: {
+    &quot;booklet.json&quot;: &quot;e359713d168d517bc5fd3b762a5f3ec5d8378027bdffd527339d9683974a1f4f&quot;,
+    &quot;boot_receipt.json&quot;: &quot;e1855d3c3a6913b98b9262634ed40601b880d706b17868b7e30bbdf129a884b1&quot;,
+    &quot;internal_cabinet.json&quot;: &quot;ec609fd73b8356c87ed168dfee930f1af7c7b4552be5c93d6aa7329a236362fe&quot;,
+    &quot;policy.json&quot;: &quot;8829eaf811f15d7b3042159391b359b995fb7d3d7dfd7a19c309dfadfa6b71e2&quot;,
+    &quot;read_slip.json&quot;: &quot;c1e388284031d693cccd11ba5477fb7a3420dd367ec16a0510f5e34f8f7e274c&quot;
+  },
+  &quot;retained_original_slips&quot;: [
+    &quot;boot_receipt.json&quot;,
+    &quot;read_slip.json&quot;
+  ],
+  &quot;internal_cabinet_entry_count&quot;: 1,
+  &quot;internal_cabinet_aggregate_sha256&quot;: &quot;17e9da7fb8bfe4de463b24c7e1eaa3b64ce3c05e708c44bbe910bd8647c67584&quot;,
+  &quot;internal_cabinet_note&quot;: &quot;其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细&quot;,
+  &quot;booklet&quot;: {
+    &quot;booklet_id&quot;: &quot;BK-SYN05-003-J&quot;,
+    &quot;component_batch&quot;: &quot;reader-batch-S9&quot;,
+    &quot;days&quot;: 5,
+    &quot;signed&quot;: true,
+    &quot;joint_terms&quot;: &quot;recorded&quot;,
+    &quot;archive_binding&quot;: {
+      &quot;p1&quot;: &quot;ARC-P1&quot;,
+      &quot;p2&quot;: &quot;ARC-P2&quot;,
+      &quot;p3&quot;: &quot;ARC-P3&quot;,
+      &quot;p4&quot;: &quot;ARC-P4&quot;
+    }
+  }
+}</pre>
+  <p class="public-note">其他客户的片组摆放位置与索赔内容仅存内柜，
+     本公开页不含其标识与明细；内柜条目数：1，
+     聚合摘要：17e9da7fb8bfe4de…。</p>
+</section>
+</body>
+</html>

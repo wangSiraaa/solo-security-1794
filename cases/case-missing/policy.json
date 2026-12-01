@@ -1,0 +1,14 @@
+{
+  "policy_id": "POL-MISSING-005",
+  "case_id": "case-missing",
+  "component_batch": "reader-batch-U3",
+  "archive_ids": ["ARC-A", "ARC-B"],
+  "groups": [
+    {
+      "group_id": "roll-missing",
+      "fragments": {"f1": "ARC-A", "f2": "ARC-B"},
+      "quorum": 1
+    }
+  ],
+  "tolerated_unreadable_days": 1
+}

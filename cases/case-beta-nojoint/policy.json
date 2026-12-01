@@ -1,0 +1,14 @@
+{
+  "policy_id": "POL-BETA-002",
+  "case_id": "case-beta-nojoint",
+  "component_batch": "reader-batch-R7-rollback",
+  "archive_ids": ["ARC-A", "ARC-B", "ARC-C"],
+  "groups": [
+    {
+      "group_id": "roll-beta",
+      "fragments": {"f1": "ARC-A", "f2": "ARC-B", "f3": "ARC-C"},
+      "quorum": 2
+    }
+  ],
+  "tolerated_unreadable_days": 1
+}

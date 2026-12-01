@@ -1,0 +1,15 @@
+{
+  "booklet_id": "BK-SYN05-003",
+  "component_batch": "reader-batch-S9",
+  "days": 5,
+  "marginals": {"p1": 2, "p2": 2, "p3": 2, "p4": 2},
+  "joints": [],
+  "archives": {
+    "p1": {"archive_id": "ARC-P1"},
+    "p2": {"archive_id": "ARC-P2"},
+    "p3": {"archive_id": "ARC-P3"},
+    "p4": {"archive_id": "ARC-P4"}
+  },
+  "signed": true,
+  "note": "合成保约：四口各停两天，完整册未采联合项，允许凡符合现有数的搭配"
+}

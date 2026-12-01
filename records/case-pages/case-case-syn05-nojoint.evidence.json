@@ -1,0 +1,32 @@
+{
+  "case_id": "case-syn05-nojoint",
+  "policy_id": "POL-SYN05-003",
+  "component_batch": "reader-batch-S9",
+  "source_hashes": {
+    "booklet.json": "f202ad7fd402ba39643ab50473238f4ae116dcb6b704130aef3d189424392184",
+    "boot_receipt.json": "e1855d3c3a6913b98b9262634ed40601b880d706b17868b7e30bbdf129a884b1",
+    "internal_cabinet.json": "ec609fd73b8356c87ed168dfee930f1af7c7b4552be5c93d6aa7329a236362fe",
+    "policy.json": "beacf7407442fcad086d415040844c5d1776768c91f72d72a00111e55a26513c",
+    "read_slip.json": "3eeb7f3b4453a6e93720152644f21d47eb63ab4edb6ed3f615e3eb9c256b1f59"
+  },
+  "retained_original_slips": [
+    "boot_receipt.json",
+    "read_slip.json"
+  ],
+  "internal_cabinet_entry_count": 1,
+  "internal_cabinet_aggregate_sha256": "17e9da7fb8bfe4de463b24c7e1eaa3b64ce3c05e708c44bbe910bd8647c67584",
+  "internal_cabinet_note": "其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细",
+  "booklet": {
+    "booklet_id": "BK-SYN05-003",
+    "component_batch": "reader-batch-S9",
+    "days": 5,
+    "signed": true,
+    "joint_terms": "none-recorded",
+    "archive_binding": {
+      "p1": "ARC-P1",
+      "p2": "ARC-P2",
+      "p3": "ARC-P3",
+      "p4": "ARC-P4"
+    }
+  }
+}

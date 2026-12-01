@@ -1,0 +1,6 @@
+{
+  "machine": "M-BETA",
+  "component_batch": "reader-batch-R7-rollback",
+  "verification": "read-channel-marginal-counts-witnessed",
+  "note": "读件验单：无联合项，允许凡符合现有数的搭配"
+}

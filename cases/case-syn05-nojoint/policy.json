@@ -1,0 +1,19 @@
+{
+  "policy_id": "POL-SYN05-003",
+  "case_id": "case-syn05-nojoint",
+  "component_batch": "reader-batch-S9",
+  "archive_ids": ["ARC-P1", "ARC-P2", "ARC-P3", "ARC-P4"],
+  "groups": [
+    {
+      "group_id": "mutual-group-X",
+      "fragments": {"x1": "ARC-P1", "x2": "ARC-P2"},
+      "quorum": 1
+    },
+    {
+      "group_id": "mutual-group-Y",
+      "fragments": {"y1": "ARC-P3", "y2": "ARC-P4"},
+      "quorum": 1
+    }
+  ],
+  "tolerated_unreadable_days": 3
+}

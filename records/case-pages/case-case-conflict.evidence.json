@@ -1,0 +1,25 @@
+{
+  "case_id": "case-conflict",
+  "policy_id": "POL-CONFLICT-004",
+  "component_batch": "reader-batch-T2",
+  "source_hashes": {
+    "booklet.json": "4d80b8addf6d69e3a39b8d23ad09ed4c6c3e2abe4d868c0a09335f42ba020a25",
+    "policy.json": "f77f0ccc3c705981c1e2deae3cc23a675d37ee83acb743e130242ae6e0c3187e"
+  },
+  "retained_original_slips": [],
+  "internal_cabinet_entry_count": 0,
+  "internal_cabinet_aggregate_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "internal_cabinet_note": "其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细",
+  "booklet": {
+    "booklet_id": "BK-CONFLICT-004",
+    "component_batch": "reader-batch-T2",
+    "days": 4,
+    "signed": true,
+    "joint_terms": "recorded",
+    "archive_binding": {
+      "a": "ARC-A",
+      "b": "ARC-B",
+      "c": "ARC-C"
+    }
+  }
+}

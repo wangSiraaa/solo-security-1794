@@ -1,0 +1,6 @@
+{
+  "machine": "M-SYN05",
+  "component_batch": "reader-batch-S9",
+  "verification": "read-channel-marginal-counts-witnessed",
+  "note": "读件验单：四口边际各两天，无联合记录"
+}

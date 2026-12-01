@@ -1,0 +1,14 @@
+{
+  "policy_id": "POL-ALPHA-001",
+  "case_id": "case-alpha-jointed",
+  "component_batch": "reader-batch-R7",
+  "archive_ids": ["ARC-A", "ARC-B", "ARC-C"],
+  "groups": [
+    {
+      "group_id": "roll-alpha",
+      "fragments": {"f1": "ARC-A", "f2": "ARC-B", "f3": "ARC-C"},
+      "quorum": 2
+    }
+  ],
+  "tolerated_unreadable_days": 2
+}

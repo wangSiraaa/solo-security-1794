@@ -1,0 +1,6 @@
+{
+  "machine": "M-ALPHA",
+  "component_batch": "reader-batch-R7",
+  "verification": "read-channel-marginal-counts-witnessed",
+  "note": "读件验单：试验方只交合计数，未交每日明细"
+}

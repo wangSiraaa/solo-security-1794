@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>查案页 case-alpha-jointed</title>
+<style>
+body { font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+       margin: 2rem; color: #1a1a1a; }
+h1 { border-bottom: 2px solid #444; padding-bottom: .3rem; }
+.verdict { font-size: 1.2rem; padding: .8rem 1rem; border-radius: 6px; }
+.signed { background: #e2f4e2; border: 1px solid #2e7d32; }
+.rejected, .conflict, .awaiting { background: #fdecea; border: 1px solid #c62828; }
+.失读 { color: #c62828; font-weight: bold; }
+.可读 { color: #2e7d32; }
+table { border-collapse: collapse; margin: .5rem 0 1rem; }
+pre { background: #f5f5f5; padding: 1rem; overflow-x: auto; font-size: .85rem; }
+.public-note { font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>离线读盘复本可用性 · 正式查案页</h1>
+<p class="verdict signed">结论：签认（限额守得住）</p>
+
+    <section>
+      <h2>一、凭据来源</h2>
+      <ul>
+        <li>案号：case-alpha-jointed；保约号：POL-ALPHA-001</li>
+        <li>接班组件批次：reader-batch-R7</li>
+        <li>试验册：BK-ALPHA-001；
+            联合项：a、b 同停 2 天</li>
+        <li>边际合计：a（档号 ARC-A）停 2 天；b（档号 ARC-B）停 2 天；c（档号 ARC-C）停 2 天</li>
+        <li>核算口径：日子等权，每天一套完整开/停状态；按试验时档号比对，不拼册；
+            不假设各口独立，直接枚举完整日状态的联合分布。</li>
+        <li>原始凭据摘要（含原机试启单、读件验单）见文末证据清单，原件原样保留。</li>
+      </ul>
+    </section>
+    
+
+    <section>
+      <h2>二、最坏天数</h2>
+      <ul>
+        <li>试验册天数：4 天；与全部合计数相符的逐日搭配数：
+            3 种</li>
+        <li><strong>最坏失读：2 天</strong>；
+            最好失读：2 天</li>
+        <li>整季容许失读限额：2 天</li>
+      </ul>
+      <h3>各停摆型式的发生天数区间（可询问的合计约束）</h3>
+      <table border="1" cellspacing="0" cellpadding="4">
+        <tr><th>当天停摆档号</th><th>最少几天</th><th>最多几天</th></tr>
+        <tr><td>全开</td><td>0</td><td>2</td></tr><tr><td>ARC-A</td><td>0</td><td>0</td></tr><tr><td>ARC-B</td><td>0</td><td>0</td></tr><tr><td>ARC-A、ARC-B</td><td>0</td><td>2</td></tr><tr><td>ARC-C</td><td>0</td><td>2</td></tr><tr><td>ARC-A、ARC-C</td><td>0</td><td>0</td></tr><tr><td>ARC-B、ARC-C</td><td>0</td><td>0</td></tr><tr><td>ARC-A、ARC-B、ARC-C</td><td>0</td><td>2</td></tr>
+      </table>
+    </section>
+    
+    <section><h2>三、签认</h2><p>所有合法逐日搭配的失读天数均不超过限额。</p></section>
+    
+<section>
+  <h2>四、裁决理由</h2>
+  <ul><li>最坏失读 2 天 &lt;= 限额 2 天，签认</li></ul>
+</section>
+<section>
+  <h2>五、证据清单（原件保留）</h2>
+  <pre>{
+  &quot;case_id&quot;: &quot;case-alpha-jointed&quot;,
+  &quot;policy_id&quot;: &quot;POL-ALPHA-001&quot;,
+  &quot;component_batch&quot;: &quot;reader-batch-R7&quot;,
+  &quot;source_hashes&quot;: {
+    &quot;booklet.json&quot;: &quot;0de714cae696eef55c6a71afcfd564ee0494bc28000bf3f8053c107282991f74&quot;,
+    &quot;boot_receipt.json&quot;: &quot;c97a02d447aac61444a94908fe1129200c3d5d2cabe65590e7872ed91a3cd193&quot;,
+    &quot;policy.json&quot;: &quot;139fbd4bc674b85bb0cf6d6607afc2cebca9628aee56c0adcefc9ec5e059dd67&quot;,
+    &quot;read_slip.json&quot;: &quot;f11afd185ffa530c0bb8ce63ca7347622f134de52c795f0998f039e324f59933&quot;
+  },
+  &quot;retained_original_slips&quot;: [
+    &quot;boot_receipt.json&quot;,
+    &quot;read_slip.json&quot;
+  ],
+  &quot;internal_cabinet_entry_count&quot;: 0,
+  &quot;internal_cabinet_aggregate_sha256&quot;: &quot;44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a&quot;,
+  &quot;internal_cabinet_note&quot;: &quot;其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细&quot;,
+  &quot;booklet&quot;: {
+    &quot;booklet_id&quot;: &quot;BK-ALPHA-001&quot;,
+    &quot;component_batch&quot;: &quot;reader-batch-R7&quot;,
+    &quot;days&quot;: 4,
+    &quot;signed&quot;: true,
+    &quot;joint_terms&quot;: &quot;recorded&quot;,
+    &quot;archive_binding&quot;: {
+      &quot;a&quot;: &quot;ARC-A&quot;,
+      &quot;b&quot;: &quot;ARC-B&quot;,
+      &quot;c&quot;: &quot;ARC-C&quot;
+    }
+  }
+}</pre>
+  <p class="public-note">其他客户的片组摆放位置与索赔内容仅存内柜，
+     本公开页不含其标识与明细；内柜条目数：0，
+     聚合摘要：44136fa355b3678a…。</p>
+</section>
+</body>
+</html>

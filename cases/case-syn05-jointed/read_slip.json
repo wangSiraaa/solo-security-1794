@@ -1,0 +1,6 @@
+{
+  "machine": "M-SYN05",
+  "component_batch": "reader-batch-S9",
+  "verification": "read-channel-marginal-and-joint-counts-witnessed",
+  "note": "读件验单：四口边际各两天；组内对 p1p2、p3p4 同停 0 天，四个跨片组对各同停 1 天"
+}

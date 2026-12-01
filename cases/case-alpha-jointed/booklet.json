@@ -1,0 +1,16 @@
+{
+  "booklet_id": "BK-ALPHA-001",
+  "component_batch": "reader-batch-R7",
+  "days": 4,
+  "marginals": {"a": 2, "b": 2, "c": 2},
+  "joints": [
+    {"ports": ["a", "b"], "days": 2}
+  ],
+  "archives": {
+    "a": {"archive_id": "ARC-A"},
+    "b": {"archive_id": "ARC-B"},
+    "c": {"archive_id": "ARC-C"}
+  },
+  "signed": true,
+  "note": "首份试验：a、b 同停两天，与两者总计数一致"
+}

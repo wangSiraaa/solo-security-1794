@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>查案页 case-conflict</title>
+<style>
+body { font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+       margin: 2rem; color: #1a1a1a; }
+h1 { border-bottom: 2px solid #444; padding-bottom: .3rem; }
+.verdict { font-size: 1.2rem; padding: .8rem 1rem; border-radius: 6px; }
+.signed { background: #e2f4e2; border: 1px solid #2e7d32; }
+.rejected, .conflict, .awaiting { background: #fdecea; border: 1px solid #c62828; }
+.失读 { color: #c62828; font-weight: bold; }
+.可读 { color: #2e7d32; }
+table { border-collapse: collapse; margin: .5rem 0 1rem; }
+pre { background: #f5f5f5; padding: 1rem; overflow-x: auto; font-size: .85rem; }
+.public-note { font-size: .9rem; color: #555; }
+</style>
+</head>
+<body>
+<h1>离线读盘复本可用性 · 正式查案页</h1>
+<p class="verdict credential_conflict">结论：试验凭据抵触（合计数合不起来）</p>
+
+    <section>
+      <h2>一、凭据来源</h2>
+      <ul>
+        <li>案号：case-conflict；保约号：POL-CONFLICT-004</li>
+        <li>接班组件批次：reader-batch-T2</li>
+        <li>试验册：BK-CONFLICT-004；
+            联合项：a、b 同停 2 天</li>
+        <li>边际合计：a（档号 ARC-A）停 1 天；b（档号 ARC-B）停 2 天；c（档号 ARC-C）停 2 天</li>
+        <li>核算口径：日子等权，每天一套完整开/停状态；按试验时档号比对，不拼册；
+            不假设各口独立，直接枚举完整日状态的联合分布。</li>
+        <li>原始凭据摘要（含原机试启单、读件验单）见文末证据清单，原件原样保留。</li>
+      </ul>
+    </section>
+    
+
+    <section>
+      <h2>二、核算结论</h2>
+      <p>不存在任何与合计数相符的等权逐日搭配，或缺少有效整册；见下方理由。</p>
+    </section>
+    
+<section>
+  <h2>四、裁决理由</h2>
+  <ul><li>边际计数与联合项在等权逐日模型下无任何可行搭配，试验凭据抵触</li></ul>
+</section>
+<section>
+  <h2>五、证据清单（原件保留）</h2>
+  <pre>{
+  &quot;case_id&quot;: &quot;case-conflict&quot;,
+  &quot;policy_id&quot;: &quot;POL-CONFLICT-004&quot;,
+  &quot;component_batch&quot;: &quot;reader-batch-T2&quot;,
+  &quot;source_hashes&quot;: {
+    &quot;booklet.json&quot;: &quot;4d80b8addf6d69e3a39b8d23ad09ed4c6c3e2abe4d868c0a09335f42ba020a25&quot;,
+    &quot;policy.json&quot;: &quot;f77f0ccc3c705981c1e2deae3cc23a675d37ee83acb743e130242ae6e0c3187e&quot;
+  },
+  &quot;retained_original_slips&quot;: [],
+  &quot;internal_cabinet_entry_count&quot;: 0,
+  &quot;internal_cabinet_aggregate_sha256&quot;: &quot;44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a&quot;,
+  &quot;internal_cabinet_note&quot;: &quot;其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细&quot;,
+  &quot;booklet&quot;: {
+    &quot;booklet_id&quot;: &quot;BK-CONFLICT-004&quot;,
+    &quot;component_batch&quot;: &quot;reader-batch-T2&quot;,
+    &quot;days&quot;: 4,
+    &quot;signed&quot;: true,
+    &quot;joint_terms&quot;: &quot;recorded&quot;,
+    &quot;archive_binding&quot;: {
+      &quot;a&quot;: &quot;ARC-A&quot;,
+      &quot;b&quot;: &quot;ARC-B&quot;,
+      &quot;c&quot;: &quot;ARC-C&quot;
+    }
+  }
+}</pre>
+  <p class="public-note">其他客户的片组摆放位置与索赔内容仅存内柜，
+     本公开页不含其标识与明细；内柜条目数：0，
+     聚合摘要：44136fa355b3678a…。</p>
+</section>
+</body>
+</html>

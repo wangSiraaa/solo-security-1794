@@ -1,0 +1,16 @@
+{
+  "booklet_id": "BK-CONFLICT-004",
+  "component_batch": "reader-batch-T2",
+  "days": 4,
+  "marginals": {"a": 1, "b": 2, "c": 2},
+  "joints": [
+    {"ports": ["a", "b"], "days": 2}
+  ],
+  "archives": {
+    "a": {"archive_id": "ARC-A"},
+    "b": {"archive_id": "ARC-B"},
+    "c": {"archive_id": "ARC-C"}
+  },
+  "signed": true,
+  "note": "抵触册：a 边际只停 1 天，却登记 a、b 同停 2 天"
+}

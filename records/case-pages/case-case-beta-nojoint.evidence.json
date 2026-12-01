@@ -1,0 +1,30 @@
+{
+  "case_id": "case-beta-nojoint",
+  "policy_id": "POL-BETA-002",
+  "component_batch": "reader-batch-R7-rollback",
+  "source_hashes": {
+    "booklet.json": "fb7b5acca483a6cfd99bbfbd53c04a05a3b077ea9c7c53206c2471216800f9ef",
+    "boot_receipt.json": "8532acf0185560be659dfcf6bffae06f22e6cc10f583457015328e51045ba5d0",
+    "policy.json": "5ef0d9dad424a3fec84136f595fde685de7848a2b0be20a58ffada35b5b9414d",
+    "read_slip.json": "7d2f77eb52a0e16a4719adeed22acf36ef62560fd39c5715de5f94745cf34a3f"
+  },
+  "retained_original_slips": [
+    "boot_receipt.json",
+    "read_slip.json"
+  ],
+  "internal_cabinet_entry_count": 0,
+  "internal_cabinet_aggregate_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "internal_cabinet_note": "其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细",
+  "booklet": {
+    "booklet_id": "BK-BETA-002",
+    "component_batch": "reader-batch-R7-rollback",
+    "days": 4,
+    "signed": true,
+    "joint_terms": "none-recorded",
+    "archive_binding": {
+      "a": "ARC-A",
+      "b": "ARC-B",
+      "c": "ARC-C"
+    }
+  }
+}

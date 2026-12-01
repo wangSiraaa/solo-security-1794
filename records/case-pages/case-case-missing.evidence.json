@@ -1,0 +1,15 @@
+{
+  "case_id": "case-missing",
+  "policy_id": "POL-MISSING-005",
+  "component_batch": "reader-batch-U3",
+  "source_hashes": {
+    "boot_receipt.json": "7d33e49c5f39ca3b39730813cf35042499f45b52d1d0253833bf60183d9c634f",
+    "policy.json": "bb0c286bf59116b437b1694e937a115d406e258acf5c9d1b8ed52cf590ef76c8"
+  },
+  "retained_original_slips": [
+    "boot_receipt.json"
+  ],
+  "internal_cabinet_entry_count": 0,
+  "internal_cabinet_aggregate_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "internal_cabinet_note": "其他客户摆放位置与索赔内容仅留内柜，公开页不含其标识与明细"
+}

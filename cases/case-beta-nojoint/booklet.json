@@ -1,0 +1,14 @@
+{
+  "booklet_id": "BK-BETA-002",
+  "component_batch": "reader-batch-R7-rollback",
+  "days": 4,
+  "marginals": {"a": 2, "b": 2, "c": 2},
+  "joints": [],
+  "archives": {
+    "a": {"archive_id": "ARC-A"},
+    "b": {"archive_id": "ARC-B"},
+    "c": {"archive_id": "ARC-C"}
+  },
+  "signed": true,
+  "note": "真实回退启用组件的合格整册：只记各口两天，未记录联合数"
+}
